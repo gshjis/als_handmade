@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "als-handmade"
+version = "0.1.0"
+description = ""
+authors = ["gshjis <ilya.togan@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+pandas = "^3.0.1"
+numpy = "^2.4.2"
+matplotlib = "^3.10.8"
+scikit-learn = "^1.8.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
