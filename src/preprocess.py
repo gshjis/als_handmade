@@ -1,8 +1,8 @@
 import pandas as pd
 import os
 
-os.mkdir("src/dicts")
-os.mkdir("src/tables")
+# os.mkdir("src/dicts")
+# os.mkdir("src/tables")
 
 df = pd.read_csv('src/tables/rating.csv')
 
@@ -22,5 +22,5 @@ df['movie_idx'] = df.apply(lambda row: movie2idx[row.movieId], axis=1)
 
 df = df.drop(columns=['timestamp'])
 
-df.to_csv('src/edited_rating.csv', index=False)
+df.to_csv('src/tables/edited_rating.csv', index=False)
 print("DONE")

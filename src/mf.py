@@ -7,23 +7,23 @@ from datetime import datetime
 from copy import deepcopy
 
 import os
-if not os.path.exists('user2movie.json') or \
-   not os.path.exists('movie2user.json') or \
-   not os.path.exists('usermovie2rating.json') or \
-   not os.path.exists('usermovie2rating_test.json'):
+if not os.path.exists('src/dicts/user2movie.json') or \
+   not os.path.exists('src/dicts/movie2user.json') or \
+   not os.path.exists('src/dicts/usermovie2rating.json') or \
+   not os.path.exists('src/dicts/usermovie2rating_test.json'):
    import preprocess2dict
 
 
-with open('user2movie.json', 'rb') as f:
+with open('src/dicts/user2movie.json', 'rb') as f:
   user2movie = pickle.load(f)
 
-with open('movie2user.json', 'rb') as f:
+with open('src/dicts/movie2user.json', 'rb') as f:
   movie2user = pickle.load(f)
 
-with open('usermovie2rating.json', 'rb') as f:
+with open('src/dicts/usermovie2rating.json', 'rb') as f:
   usermovie2rating = pickle.load(f)
 
-with open('usermovie2rating_test.json', 'rb') as f:
+with open('src/dicts/usermovie2rating_test.json', 'rb') as f:
   usermovie2rating_test = pickle.load(f)
 
 
